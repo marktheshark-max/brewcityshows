@@ -1,41 +1,5 @@
 [
   {
-    "id": "xray-6ad17020b3e13679465a335c",
-    "artist": "Surefire / Torment / Dead7 / How it Ends / Moral Grey",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2026-12-04",
-    "time": "5:30 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/04/surefire",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1792111653463-OUGC7PT5I4FYNB3T1F93/20261204_Surefire_Square.jpg"
-  },
-  {
-    "id": "xray-6ab9ca658eb6f87b634b912e",
-    "artist": "Whores / Spinner / Magnetic Minds",
-    "venue": "Garibaldi",
-    "neighborhood": "Bay View",
-    "date": "2026-12-04",
-    "time": "7:00 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/04/whores",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1790561188000-13M12S04ZOUQ2D67KZXM/20261204_Whores_Square.jpg"
-  },
-  {
-    "id": "shank-2026-12-04-11",
-    "artist": "Davina and the Vagabonds",
-    "venue": "Shank Hall",
-    "neighborhood": "East Side",
-    "date": "2026-12-04",
-    "time": "8:00 PM",
-    "age": "21+",
-    "price": "$25.00",
-    "ticketUrl": "https://www.ticketweb.com/event/davina-and-the-vagabonds-shank-hall-tickets/15043703",
-    "image": ""
-  },
-  {
     "id": "xray-6af65ab3bf046032bc8f9ac0",
     "artist": "Punk Rock Saves X-Mas",
     "venue": "X-Ray Arcade",
@@ -60,7 +24,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795818501143-EP2C401RSBTH8E0OG5EC/20261205_TRSH_Square.jpg"
   },
   {
-    "id": "shank-2026-12-05-19",
+    "id": "shank-2026-12-05-11",
     "artist": "Anthony Gomes",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -132,7 +96,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1793934567131-IUKDHLX6G4D2LLOZR4O1/20261210_ScottBiram_Square.jpg"
   },
   {
-    "id": "shank-2026-12-10-27",
+    "id": "shank-2026-12-10-19",
     "artist": "65 North Pickers",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -168,7 +132,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1793409048180-543FT9TJTML75VX47XG9/20261211_RatTally_Square.jpg"
   },
   {
-    "id": "shank-2026-12-11-35",
+    "id": "shank-2026-12-11-27",
     "artist": "The Reverend Peyton\u2019s Big Damn Band, Adrian and Meredith",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -216,7 +180,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1792275946635-9KKROWMWBRED2IQJ0DHW/20261212_Endswell_Square.jpg"
   },
   {
-    "id": "shank-2026-12-12-43",
+    "id": "shank-2026-12-12-35",
     "artist": "Think Floyd USA",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -276,7 +240,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1791910711732-V28LMMORBEYSDGMSA753/20261216_HungerGames_Square.jpg"
   },
   {
-    "id": "shank-2026-12-16-50",
+    "id": "shank-2026-12-16-42",
     "artist": "Delvon Lamarr",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -300,7 +264,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1791517703359-JMA38OD6C0RON08DC1IX/20261217_BloodOrchid_Square.jpg"
   },
   {
-    "id": "shank-2026-12-17-58",
+    "id": "shank-2026-12-17-50",
     "artist": "On The Lash",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -360,7 +324,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1793113433707-KC94DDORHV0C8Q8TUDYG/20261219_Edging_Square.jpg"
   },
   {
-    "id": "shank-2026-12-19-66",
+    "id": "shank-2026-12-19-58",
     "artist": "Southbound",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -396,7 +360,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1792108719718-TMLOCLL6PO0EAL30PIHX/20261221_BreeAlexandra_Square.jpg"
   },
   {
-    "id": "shank-2026-12-21-74",
+    "id": "shank-2026-12-21-66",
     "artist": "The Sleighriders",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -420,7 +384,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795044749030-B83P5Q5FKM0655WGPS9J/20261226_1984_Square.jpg"
   },
   {
-    "id": "shank-2026-12-26-82",
+    "id": "shank-2026-12-26-74",
     "artist": "No Can Do \u2013 A Tribute To The Music of Hall & Oates",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -480,7 +444,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796241961446-OM6NAINFA2IPVL7B9D55/20270102_Severin_Square.jpg"
   },
   {
-    "id": "shank-2027-01-02-89",
+    "id": "shank-2027-01-02-81",
     "artist": "Candy Cigarette, Fakeout, Nothing of Consequence",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -504,7 +468,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796051414894-G39JYJQKDG1W4OGBLC92/20270109_HorridMass_Square.jpg"
   },
   {
-    "id": "shank-2027-01-09-97",
+    "id": "shank-2027-01-09-89",
     "artist": "DIO RULES: Tribute to Rainbow, Black Sabbath, and Dio",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -552,7 +516,19 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1786490251928-LWQOI3ML43EHMYYAVKFD/20270114_Missio_Square.jpg"
   },
   {
-    "id": "shank-2027-01-16-105",
+    "id": "xray-6b109fad3d56873da87331cc",
+    "artist": "Living in Oblivion: Dark 80's and 90's Video Dance Party",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-01-15",
+    "time": "8:00 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/01/15/livinginoblivion",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796251734083-6AWHAT8MK99HGAREI7HX/20270115_LivingInOblivion_Square.jpg"
+  },
+  {
+    "id": "shank-2027-01-16-97",
     "artist": "Nivrana: Tribute to Nirvana",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -564,7 +540,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-01-17-113",
+    "id": "shank-2027-01-17-105",
     "artist": "Adrienne Iapalucci",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -612,7 +588,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794797344075-QMHFREX2JI42MUOMZ2FH/20270123_SiDiosQuiere_Square.jpg"
   },
   {
-    "id": "shank-2027-01-23-121",
+    "id": "shank-2027-01-23-113",
     "artist": "Michael McDermott",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -636,7 +612,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795533150767-E5JRA56ODQMWAZQDWZBE/20270124_OnlyGodForgives_Square.jpg"
   },
   {
-    "id": "shank-2027-01-29-129",
+    "id": "shank-2027-01-29-121",
     "artist": "Hypnotized: The Music of Fleetwood Mac",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -648,7 +624,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-01-30-137",
+    "id": "shank-2027-01-30-129",
     "artist": "Terrapin Stallion",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -672,7 +648,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1792610678999-UDC8AIIUK0TG0PTDYM9J/20270205_ScarletDemore_Square.jpg"
   },
   {
-    "id": "shank-2027-02-05-145",
+    "id": "shank-2027-02-05-137",
     "artist": "Miles Nielsen & The Rusted Hearts, Louie and the Flashbombs",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -696,7 +672,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794798940935-PZ4WZNNELBSMNWCM5G9O/20270207_Siniu_Square.jpg"
   },
   {
-    "id": "shank-2027-02-11-153",
+    "id": "shank-2027-02-11-145",
     "artist": "C.J. Chenier & The Red Hot Louisiana Band",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -708,7 +684,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-02-13-161",
+    "id": "shank-2027-02-13-153",
     "artist": "The R&B Cadets",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -732,7 +708,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795832161104-JUCKU6LEXPICT9FX5QF5/20270213_TheEffigies_Square.jpg"
   },
   {
-    "id": "shank-2027-02-15-169",
+    "id": "shank-2027-02-15-161",
     "artist": "That 1 Guy",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -756,7 +732,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1793462376955-L4PMXXPDTNHUXQKZW4TL/20270219_Shaheri_Square.jpg"
   },
   {
-    "id": "shank-2027-02-19-177",
+    "id": "shank-2027-02-19-169",
     "artist": "Tommy Castro & The Painkillers",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -780,7 +756,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796046428429-Y4JUJYUHABMOKA081ODJ/SQUARE.jpg"
   },
   {
-    "id": "shank-2027-02-24-185",
+    "id": "shank-2027-02-24-177",
     "artist": "The Queers, Toxic Energy",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -804,7 +780,19 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1790709514747-O86XP72M8PMDGQFYBA2Y/20270227_YouthFountain_Square.jpg"
   },
   {
-    "id": "shank-2027-02-27-193",
+    "id": "xray-6b10874cc6327f5ba0c078a3",
+    "artist": "Knoll / Ruin Dweller / Horrid Mass / Scroll",
+    "venue": "Garibaldi",
+    "neighborhood": "Bay View",
+    "date": "2027-02-27",
+    "time": "6:30 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/02/27/knoll",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796245639098-WJ53U1KXX86HOYPLH9OO/20270227_Knoll.jpg"
+  },
+  {
+    "id": "shank-2027-02-27-185",
     "artist": "Terrapin Flyer",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -852,7 +840,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1792709021411-SP7GYHKOH2GE2Y9IHXEW/20270301_Ventana_Square.jpg"
   },
   {
-    "id": "shank-2027-03-01-201",
+    "id": "shank-2027-03-01-193",
     "artist": "Trapt",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -864,7 +852,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-03-02-209",
+    "id": "shank-2027-03-02-201",
     "artist": "Albert Lee",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -876,7 +864,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-03-04-217",
+    "id": "shank-2027-03-04-209",
     "artist": "Chris Knight",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -888,7 +876,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-03-05-225",
+    "id": "shank-2027-03-05-217",
     "artist": "Josh Rouse",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -900,7 +888,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-03-06-233",
+    "id": "shank-2027-03-06-225",
     "artist": "Seaside Zoo (Grateful Dead Tribute)",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -924,7 +912,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794272820854-Y3G29NPSQ6MHPSU8X48H/20270307_Capstan_Square.jpg"
   },
   {
-    "id": "shank-2027-03-12-241",
+    "id": "shank-2027-03-12-233",
     "artist": "U2Zoo",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -948,7 +936,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1790567339111-8K0HC5OKZSYOIR4MKOOM/20270313_SisterWifeSexStrike_Square.jpg"
   },
   {
-    "id": "shank-2027-03-13-249",
+    "id": "shank-2027-03-13-241",
     "artist": "Jagged Little Pill: The Alanis Tribute, Lilith Affair: The Lilith Music Experience",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -960,7 +948,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-03-14-257",
+    "id": "shank-2027-03-14-249",
     "artist": "Jeremiah Harmon",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -996,7 +984,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795825805497-1C6ZNHA27YDWJHAL9P23/20270317_Rev3rent_Square.jpg"
   },
   {
-    "id": "shank-2027-03-17-265",
+    "id": "shank-2027-03-17-257",
     "artist": "Trever M. Keith & Lilly Hiatt",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1020,7 +1008,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795833569602-K6IR9CEMODG6F2VG9C69/20270318_ExterminationDismemberment_Square.jpg"
   },
   {
-    "id": "shank-2027-03-18-273",
+    "id": "shank-2027-03-18-265",
     "artist": "Stanley Jordan",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1032,7 +1020,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-03-20-281",
+    "id": "shank-2027-03-20-273",
     "artist": "Fluffy (Ween Tribute Band)",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1056,7 +1044,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794928768872-D44JM2W9YUFPSXXIS0RS/20270321_CoryBranan_Square.jpg"
   },
   {
-    "id": "shank-2027-03-21-289",
+    "id": "shank-2027-03-21-281",
     "artist": "The Lemonheads",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1080,7 +1068,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795821752666-O7N4QTAITPZES7GN6QU2/20270325_TheToasters_Square.jpg"
   },
   {
-    "id": "shank-2027-03-25-297",
+    "id": "shank-2027-03-25-289",
     "artist": "Moonshine Bandits",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1116,7 +1104,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1792417392503-I6BNLVTUARBULVQFI0FG/20260327_TheDollyrots_Square.jpg"
   },
   {
-    "id": "shank-2027-03-27-305",
+    "id": "shank-2027-03-27-297",
     "artist": "The Steepwater Band",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1128,7 +1116,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-03-313",
+    "id": "shank-2027-04-03-305",
     "artist": "C\u00e9cilia",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1140,7 +1128,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-06-321",
+    "id": "shank-2027-04-06-313",
     "artist": "Rasputina, Buffalo Nichols",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1152,7 +1140,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-08-329",
+    "id": "shank-2027-04-08-321",
     "artist": "Richard Shindell",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1164,7 +1152,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-09-337",
+    "id": "shank-2027-04-09-329",
     "artist": "Cash Box Kings",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1176,7 +1164,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-10-345",
+    "id": "shank-2027-04-10-337",
     "artist": "Planet Purple",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1188,7 +1176,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-11-353",
+    "id": "shank-2027-04-11-345",
     "artist": "Casey James",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1210,6 +1198,18 @@
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/04/15/cursive",
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794536525552-HN1SXXEEH9MOBW6J5BN7/20270415_Cursive_Square.jpg"
+  },
+  {
+    "id": "shank-2027-04-17-353",
+    "artist": "Cosmic Railroad\u2019s Grateful Dead Night",
+    "venue": "Shank Hall",
+    "neighborhood": "East Side",
+    "date": "2027-04-17",
+    "time": "8:00 PM",
+    "age": "21+",
+    "price": "$15.00",
+    "ticketUrl": "https://www.ticketweb.com/event/cosmic-railroads-grateful-dead-night-shank-hall-tickets/15083833",
+    "image": ""
   },
   {
     "id": "xray-6afe2f53fde7967e70001886",
