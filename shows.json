@@ -1,29 +1,5 @@
 [
   {
-    "id": "xray-6ace921b08e6fd4ded360132",
-    "artist": "Namaste at the X-Ray: Metal Yoga",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2026-12-06",
-    "time": "10:30 AM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/06/yoga",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1791923483536-QBFSGEX3D17TB7BXF5UH/20261206_Namaste_Square.jpg"
-  },
-  {
-    "id": "xray-6aac971bcb345d413a0baff2",
-    "artist": "I am the Avalanche / Matt Embree / Bad Luck",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2026-12-06",
-    "time": "6:30 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/06/iamtheavalance",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794281011598-V9ZLUY66YJ1HDMB5BNL2/20261206_IAmTheAvalanche_Square.jpg"
-  },
-  {
     "id": "xray-6ae96ebfb9386e30587c8c0a",
     "artist": "Reflection of Flesh / Scroll / Armored Laceration / Mazoku",
     "venue": "X-Ray Arcade",
