@@ -97,9 +97,9 @@
   },
   {
     "id": "xray-6ad3f3dafb773f44762aee0c",
-    "artist": "Endswell / Garden Home / In Shining Armour / Frantic Repair",
-    "venue": "Cactus Club",
-    "neighborhood": "Bay View",
+    "artist": "SOLD OUT! @ CACTUS CLUB: Endswell / Garden Home / In Shining Armour / Frantic Repair",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
     "date": "2026-12-12",
     "time": "6:30 PM",
     "age": "All Ages / Check Venue",
@@ -649,7 +649,7 @@
   },
   {
     "id": "xray-6b0a388db2834d1b438a3f51",
-    "artist": "The Effigies / The Crosses",
+    "artist": "The Effigies / The Crosses / Exit Statements",
     "venue": "X-Ray Arcade",
     "neighborhood": "Cudahy",
     "date": "2027-02-13",
@@ -657,7 +657,7 @@
     "age": "All Ages / Check Venue",
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/02/13/theeffigies",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795832161104-JUCKU6LEXPICT9FX5QF5/20270213_TheEffigies_Square.jpg"
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796787076313-JAUQXIDL9CB2T9BDXAFZ/20270213_TheEffigies_Square.jpg"
   },
   {
     "id": "shank-2027-02-15-161",
@@ -718,6 +718,18 @@
     "price": "$20.00",
     "ticketUrl": "https://www.ticketweb.com/event/the-queers-toxic-energy-shank-hall-tickets/14378674",
     "image": ""
+  },
+  {
+    "id": "xray-6b121a1c5db6c86da19b363e",
+    "artist": "Slothrust",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-02-26",
+    "time": "7:00 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/02/19/slothrust",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796789164219-E3A4CL3YGIZCDBCK16F9/20270226_Slothrust_Square.jpg"
   },
   {
     "id": "xray-6ab68eaa6b091d50ff059f66",
@@ -984,6 +996,18 @@
     "image": ""
   },
   {
+    "id": "xray-6b0e1c2d15471c5218f417da",
+    "artist": "Forager",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-03-21",
+    "time": "6:30 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/03/21/forager",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796087023988-O20QOZED0HDLJ8MNG76E/20270321_Forager_Square.jpg"
+  },
+  {
     "id": "xray-6ad6b6e47bf69a1e66788594",
     "artist": "Cory Branan / Dead Dead Swans",
     "venue": "Anodyne",
@@ -1145,7 +1169,7 @@
     "venue": "Shank Hall",
     "neighborhood": "East Side",
     "date": "2027-04-11",
-    "time": "8:00 PM",
+    "time": "7:30 PM",
     "age": "21+",
     "price": "$25.00",
     "ticketUrl": "https://www.ticketweb.com/event/casey-james-shank-hall-tickets/14454724",
