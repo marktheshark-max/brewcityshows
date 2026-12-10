@@ -1,17 +1,5 @@
 [
   {
-    "id": "xray-6ad826c7be19f86eeeb3629f",
-    "artist": "Boy Hero / Socially Suspect / Adult Book Club / Othertones",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2026-12-09",
-    "time": "6:00 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/09/boyhero",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795925110926-GJWJ1KKXN7H6XF6MZB7H/20261209_BoyHero_Square.jpg"
-  },
-  {
     "id": "xray-6ab457a95c3a1d28f004457e",
     "artist": "Scott H. Biram / Jayke Orvis / Dead Dead Swans / The Piss Poor Players",
     "venue": "X-Ray Arcade",
@@ -708,6 +696,18 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796046428429-Y4JUJYUHABMOKA081ODJ/SQUARE.jpg"
   },
   {
+    "id": "xray-6b0ee1cff029ba1f5d944611",
+    "artist": "Hed PE / Primer 55",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-02-23",
+    "time": "6:00 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/02/23/hedpe",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796138137923-WW4KYVN2NGX4O7288KB5/20270223_HedPE_Square.jpg"
+  },
+  {
     "id": "shank-2027-02-24-177",
     "artist": "The Queers, Toxic Energy",
     "venue": "Shank Hall",
@@ -850,6 +850,18 @@
     "price": "$20.00",
     "ticketUrl": "https://www.ticketweb.com/event/josh-rouse-shank-hall-tickets/14453194",
     "image": ""
+  },
+  {
+    "id": "xray-6b122626c04c7f3d9d86a1a7",
+    "artist": "Be Your Own Pet / Body Shop",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-03-06",
+    "time": "6:30 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/03/06/beyourownpet",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796352042247-MKXHB8HUKN7CBOIX45P4/20270306_BeYourOwnPet_Square.jpg"
   },
   {
     "id": "shank-2027-03-06-225",
@@ -1069,7 +1081,7 @@
   },
   {
     "id": "xray-6ad61cf3a75b783217f4848c",
-    "artist": "The Dollyrots / Leggy",
+    "artist": "The Dollyrots / Leggy / Devils Teeth / Aeropax",
     "venue": "X-Ray Arcade",
     "neighborhood": "Cudahy",
     "date": "2027-03-27",
@@ -1077,7 +1089,7 @@
     "age": "All Ages / Check Venue",
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/013/27/thedollyrots",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1792417392503-I6BNLVTUARBULVQFI0FG/20260327_TheDollyrots_Square.jpg"
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796866549338-VY0LRTJHL5DE9Q7JITE4/20260327_TheDollyrots_Square.jpg"
   },
   {
     "id": "shank-2027-03-27-297",
