@@ -1,17 +1,5 @@
 [
   {
-    "id": "xray-6ac8e6c9eda9bd4b4a381b86",
-    "artist": "Filth / Narcotic Wasteland / Killcrown / Knifeback",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2026-12-14",
-    "time": "6:00 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/14/filth",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1793244459424-PZ4ICQF6NKCKYL2CBXE3/20261214_Filth_Square.jpg"
-  },
-  {
     "id": "xray-6ada8c3849393a4b586b6cbe",
     "artist": "Hosts / Already in Jail / Robbie Sender",
     "venue": "X-Ray Arcade",
@@ -348,6 +336,18 @@
     "image": ""
   },
   {
+    "id": "xray-6b1c3ade7f86741f8956ac1d",
+    "artist": "Cloud Rat / Mind Harvester / Adrenochrome / Human Cost",
+    "venue": "Falcon Bowl",
+    "neighborhood": "Riverwest",
+    "date": "2027-01-20",
+    "time": "6:30 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/01/20/cloudrat",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797012478952-JH6LVV4QAXQA4GYQCZXT/20270120_CloudRat_Square.jpg"
+  },
+  {
     "id": "xray-6abaed9b83654a7a1b266399",
     "artist": "Jon Spencer",
     "venue": "X-Ray Arcade",
@@ -529,7 +529,7 @@
   },
   {
     "id": "xray-6b18c24fc4da336770ad5312",
-    "artist": "Combust / Imposter / Frothing Mad",
+    "artist": "Combust / Imposter / Frothing Mad / World I Hate",
     "venue": "The Rave",
     "neighborhood": "Milwaukee",
     "date": "2027-02-13",
@@ -537,7 +537,7 @@
     "age": "All Ages / Check Venue",
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/02/13/combust",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796785091795-6SLJ5EZJME0GYM5OAUGO/20270213_Combust_Square.jpg"
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797275101386-0BGPE5R0RB4AG9IMZ0AC/20270213_Combust_Square.jpg"
   },
   {
     "id": "shank-2027-02-13-130",
@@ -1032,6 +1032,18 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794892951120-XMVIQZZ4XWRQVG6OFTQ0/20270326_Midrift_Square.jpg"
   },
   {
+    "id": "shank-2027-03-26-282",
+    "artist": "Tobacco Road",
+    "venue": "Shank Hall",
+    "neighborhood": "East Side",
+    "date": "2027-03-26",
+    "time": "8:00 PM",
+    "age": "21+",
+    "price": "$20.00",
+    "ticketUrl": "https://www.ticketweb.com/event/tobacco-road-shank-hall-tickets/15106303",
+    "image": ""
+  },
+  {
     "id": "xray-6ad61cf3a75b783217f4848c",
     "artist": "The Dollyrots / Leggy / Devils Teeth / Aeropax",
     "venue": "X-Ray Arcade",
@@ -1044,7 +1056,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796866549338-VY0LRTJHL5DE9Q7JITE4/20260327_TheDollyrots_Square.jpg"
   },
   {
-    "id": "shank-2027-03-27-282",
+    "id": "shank-2027-03-27-290",
     "artist": "The Steepwater Band",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1056,7 +1068,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-03-28-290",
+    "id": "shank-2027-03-28-298",
     "artist": "Walter Trout",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1068,7 +1080,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-03-298",
+    "id": "shank-2027-04-03-306",
     "artist": "C\u00e9cilia",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1080,7 +1092,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-04-306",
+    "id": "shank-2027-04-04-314",
     "artist": "Ana Popovic",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1092,7 +1104,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-06-314",
+    "id": "shank-2027-04-06-322",
     "artist": "Rasputina, Buffalo Nichols",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1104,7 +1116,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-08-322",
+    "id": "shank-2027-04-08-330",
     "artist": "Richard Shindell",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1116,7 +1128,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-09-330",
+    "id": "shank-2027-04-09-338",
     "artist": "Cash Box Kings",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1128,7 +1140,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-10-338",
+    "id": "shank-2027-04-10-346",
     "artist": "Planet Purple",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1140,7 +1152,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-11-346",
+    "id": "shank-2027-04-11-354",
     "artist": "Casey James",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1164,7 +1176,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794536525552-HN1SXXEEH9MOBW6J5BN7/20270415_Cursive_Square.jpg"
   },
   {
-    "id": "shank-2027-04-17-354",
+    "id": "shank-2027-04-17-362",
     "artist": "Cosmic Railroad\u2019s Grateful Dead Night",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1200,7 +1212,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794890327329-6FQEVQ1ALIJ5MFZBY6K4/20270425_SlowCrush_Square.jpg"
   },
   {
-    "id": "shank-2027-05-07-362",
+    "id": "shank-2027-05-07-370",
     "artist": "mike watt + the missingmen",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1212,7 +1224,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-05-08-370",
+    "id": "shank-2027-05-08-378",
     "artist": "Hopelessly Devoted: A Tribute to Olivia Newton-John",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1236,7 +1248,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794279517074-889VRBM2V169RR4FO3WB/20270626_EarthTongue_Square.jpg"
   },
   {
-    "id": "shank-2027-09-05-378",
+    "id": "shank-2027-09-05-386",
     "artist": "The Tannahill Weavers",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
