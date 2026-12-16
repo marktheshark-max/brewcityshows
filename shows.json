@@ -1,17 +1,5 @@
 [
   {
-    "id": "xray-6ada8c3849393a4b586b6cbe",
-    "artist": "Hosts / Already in Jail / Robbie Sender",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2026-12-15",
-    "time": "6:00 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/15/hosts",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1793758953340-LXTNP3V2Z3PTM7YA8AWS/20261215_Hosts_Square.jpg"
-  },
-  {
     "id": "xray-6ace601e0bfd4031df1ad929",
     "artist": "Ayesha Voodoo Presents: The Hunger Games - Lip Sync Lollapalooza",
     "venue": "X-Ray Arcade",
@@ -634,6 +622,18 @@
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/02/23/hedpe",
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796138137923-WW4KYVN2NGX4O7288KB5/20270223_HedPE_Square.jpg"
+  },
+  {
+    "id": "xray-6b1c5870d7e8de3afb48dedd",
+    "artist": "Silent Civilian / Heartsick",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-02-24",
+    "time": "6:00 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/02/24/silentcivilian",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797214845843-33LMKN0CMIYMJT3UY3MR/20270224_SilentCivilian_Square.jpg"
   },
   {
     "id": "shank-2027-02-24-154",
