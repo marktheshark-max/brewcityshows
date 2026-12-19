@@ -1,17 +1,5 @@
 [
   {
-    "id": "xray-6af2b8a85edbbb3604f8a033",
-    "artist": "Still Stayer / Quietkind / By The Thousands / These Fading Visions / Dead/Awake / Mubus",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2026-12-18",
-    "time": "5:00 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/18/stillstayer",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794293785391-H20GZLD6H7BC41F4KJ3Q/20261218_StillStayer_Square.jpg"
-  },
-  {
     "id": "xray-6b0a1878f5172560ea85c0a2",
     "artist": "Punk Rock Rummage Sale - Vintage, Vinyl and More!",
     "venue": "X-Ray Arcade",
@@ -189,7 +177,19 @@
     "age": "All Ages / Check Venue",
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/01/07/sanaall",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797464775532-K9SOVOUAZ5AZFG3B3O9R/20270107_SanaAll_Square.jpg"
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797640652570-P4GZ1QJKLD2B5VXZ6KJY/20270107_SanaAll_Square.jpg"
+  },
+  {
+    "id": "xray-6b249c0ec6edd55677708649",
+    "artist": "Ayesha Voodoo Presents: Marvel The Drag Show",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-01-08",
+    "time": "8:00 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/01/08/marvelthedragshow",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797561924242-0MX3C7XLRBSANK2P3YP8/20270108_MarvelTheDragShow_Square.jpg"
   },
   {
     "id": "xray-6b0d8fa8f74bc46b29c6f91d",
@@ -262,6 +262,18 @@
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/01/15/livinginoblivion",
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796251734083-6AWHAT8MK99HGAREI7HX/20270115_LivingInOblivion_Square.jpg"
+  },
+  {
+    "id": "xray-6b232d26c741cc66401786c3",
+    "artist": "Inherit the Earth / Strain / Un-Broken / Moral Grey / Glass Lung",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-01-16",
+    "time": "5:00 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/01/16/inherittheearth",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797467982657-XS1AEO9DFGSJ80NI03Z1/20270116_InheritTheEarth_Square.jpg"
   },
   {
     "id": "shank-2027-01-16-50",
@@ -373,7 +385,7 @@
   },
   {
     "id": "shank-2027-01-23-74",
-    "artist": "Michael McDermott",
+    "artist": "Michael McDermott, Belle Shea",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
     "date": "2027-01-23",
@@ -1068,7 +1080,19 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-03-298",
+    "id": "shank-2027-03-30-298",
+    "artist": "Stu Hamm",
+    "venue": "Shank Hall",
+    "neighborhood": "East Side",
+    "date": "2027-03-30",
+    "time": "7:30 PM",
+    "age": "21+",
+    "price": "$25.00",
+    "ticketUrl": "https://www.ticketweb.com/event/stu-hamm-shank-hall-tickets/15099613",
+    "image": ""
+  },
+  {
+    "id": "shank-2027-04-03-306",
     "artist": "C\u00e9cilia",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1080,7 +1104,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-04-306",
+    "id": "shank-2027-04-04-314",
     "artist": "Ana Popovic",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1092,7 +1116,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-05-314",
+    "id": "shank-2027-04-05-322",
     "artist": "David J",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1104,7 +1128,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-06-321",
+    "id": "shank-2027-04-06-329",
     "artist": "Rasputina, Buffalo Nichols",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1116,7 +1140,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-08-329",
+    "id": "shank-2027-04-08-337",
     "artist": "Richard Shindell",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1128,7 +1152,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-09-337",
+    "id": "shank-2027-04-09-345",
     "artist": "Cash Box Kings",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1140,7 +1164,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-10-345",
+    "id": "shank-2027-04-10-353",
     "artist": "Planet Purple",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1152,7 +1176,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-11-353",
+    "id": "shank-2027-04-11-361",
     "artist": "Casey James",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1176,7 +1200,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794536525552-HN1SXXEEH9MOBW6J5BN7/20270415_Cursive_Square.jpg"
   },
   {
-    "id": "shank-2027-04-17-361",
+    "id": "shank-2027-04-17-369",
     "artist": "Cosmic Railroad\u2019s Grateful Dead Night",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1188,7 +1212,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-18-369",
+    "id": "shank-2027-04-18-377",
     "artist": "Jay Aston\u2019s Gene Loves Jezebel",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1200,7 +1224,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-04-19-377",
+    "id": "shank-2027-04-19-385",
     "artist": "EXTC",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1260,7 +1284,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797460610119-SVM9AJKSZVMLE9OZLDV7/20270506_UntoOthers_Square.jpg"
   },
   {
-    "id": "shank-2027-05-07-385",
+    "id": "shank-2027-05-07-393",
     "artist": "mike watt + the missingmen",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1272,7 +1296,7 @@
     "image": ""
   },
   {
-    "id": "shank-2027-05-08-393",
+    "id": "shank-2027-05-08-401",
     "artist": "Hopelessly Devoted: A Tribute to Olivia Newton-John",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
@@ -1296,7 +1320,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794279517074-889VRBM2V169RR4FO3WB/20270626_EarthTongue_Square.jpg"
   },
   {
-    "id": "shank-2027-09-05-401",
+    "id": "shank-2027-09-05-409",
     "artist": "The Tannahill Weavers",
     "venue": "Shank Hall",
     "neighborhood": "East Side",
