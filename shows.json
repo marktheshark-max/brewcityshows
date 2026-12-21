@@ -1,17 +1,5 @@
 [
   {
-    "id": "xray-6aeaa04900f79609f3afe83c",
-    "artist": "Mystical Zenith / Shadeseeker / Stone Theory / Ssaann",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2026-12-20",
-    "time": "6:00 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/20/mysticalzenith",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1793762033412-NAU710W3HQAY7EQ8S3PO/20261220_MysticalZenith_Square.jpg"
-  },
-  {
     "id": "xray-6ad16669b39eef3b34d0513d",
     "artist": "Bree Alexandra / Solid Ground / Renee Bilsborough / Lylajean",
     "venue": "X-Ray Arcade",
@@ -574,6 +562,18 @@
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/02/23/hedpe",
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796138137923-WW4KYVN2NGX4O7288KB5/20270223_HedPE_Square.jpg"
+  },
+  {
+    "id": "xray-6b28bc3aff4fe50a3dcb368c",
+    "artist": "Remo Drive / In Shining Armour",
+    "venue": "Anodyne",
+    "neighborhood": "Walker's Point",
+    "date": "2027-02-24",
+    "time": "6:00 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/02/24/remodrive",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797832133992-7LUS7WWSAP4LPN91UOWT/20270224_RemoDrive_Square.jpg"
   },
   {
     "id": "xray-6b1c5870d7e8de3afb48dedd",
