@@ -1,17 +1,5 @@
 [
   {
-    "id": "xray-6b03a3ba63805f1160ff0bd0",
-    "artist": "Conniption / Thrash Ketchum",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2026-12-27",
-    "time": "2:00 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/27/conniption",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795400815969-54N9VOI5GW0TPEKED4T8/20261227_Conniption_Square.jpg"
-  },
-  {
     "id": "xray-6b0a2a2658884038fd768b7f",
     "artist": "New Years Eve 2027 Blacklight Glow Party",
     "venue": "X-Ray Arcade",
@@ -109,7 +97,7 @@
   },
   {
     "id": "xray-6afa653814a8f711da69d09e",
-    "artist": "5 for $5: Enervate / See No Evil / Payasa / Sin Sufrir / Backstabber",
+    "artist": "5 for $5: Enervate / See No Evil / Payasa / Sin Sufrir / Attrition",
     "venue": "X-Ray Arcade",
     "neighborhood": "Cudahy",
     "date": "2027-01-10",
@@ -117,7 +105,7 @@
     "age": "All Ages / Check Venue",
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/01/10/enervate",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794795402465-GJ8CGNPV4X3HEJMTPUOV/20270110_Enervate_Square.jpg"
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1798421398523-DSOUA6DIVKMP5GGU9DX1/20270110_Enervate_Square.jpg"
   },
   {
     "id": "xray-6afd4910c4c8ee19f9e3701a",
