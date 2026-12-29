@@ -48,6 +48,18 @@
     "image": ""
   },
   {
+    "id": "xray-6b32e51e88832f2d3dc941c5",
+    "artist": "CLOSED for a Private Event",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-01-03",
+    "time": "8:00 AM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/01/03/closed",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1622834058796-9YVXAU07NR9LX7G1CLQS/XRA_CLOSED.jpg"
+  },
+  {
     "id": "xray-6b23209fc741cc6640160827",
     "artist": "Sana All / Frantic Repair / Tiny Vamp / Aergo",
     "venue": "X-Ray Arcade",
@@ -169,15 +181,15 @@
   },
   {
     "id": "xray-6b21e4c83807d042f3d3e309",
-    "artist": "BBYMUTHA",
+    "artist": "BBYMUTHA / DJ Megadon / Lilfiji69 / Spaidez / Ef Ay",
     "venue": "X-Ray Arcade",
     "neighborhood": "Cudahy",
     "date": "2027-01-17",
-    "time": "7:00 PM",
+    "time": "6:30 PM",
     "age": "All Ages / Check Venue",
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/01/17/bbymutha",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797383576971-FZGRN0P85MLAYRKMZK1Q/20270117_Bbymutha_Square.jpg"
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1798527487627-8XO1HZ21TGOFWM58TV75/20270117_Bbymutha_Square.jpg"
   },
   {
     "id": "shank-2027-01-17-35",
@@ -517,7 +529,7 @@
   },
   {
     "id": "xray-6b28bc3aff4fe50a3dcb368c",
-    "artist": "Remo Drive / In Shining Armour",
+    "artist": "Remo Drive / In Shining Armour / Barely Civil / Human Ant Farm",
     "venue": "Anodyne",
     "neighborhood": "Walker's Point",
     "date": "2027-02-24",
@@ -525,7 +537,7 @@
     "age": "All Ages / Check Venue",
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/02/24/remodrive",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797998644749-5WJVM7AVCT2HUS56ZW5Q/20270224_RemoDrive_Square.jpg"
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1798528619139-22055EATVI0CGCHOC30H/20270224_RemoDrive_Square.jpg"
   },
   {
     "id": "xray-6b1c5870d7e8de3afb48dedd",
@@ -1222,6 +1234,18 @@
     "price": "$20",
     "ticketUrl": "https://www.ticketweb.com/event/hopelessly-devoted-a-tribute-to-shank-hall-tickets/15069713",
     "image": ""
+  },
+  {
+    "id": "xray-6b3353e8010d1c00645b4fdc",
+    "artist": "Apes of the State / Hans Gruber & the Diehards",
+    "venue": "Falcon Bowl",
+    "neighborhood": "Riverwest",
+    "date": "2027-05-16",
+    "time": "7:00 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/05/16/apesofthestate",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1798526513170-67MVX8FL7HT3KETXPSX9/20270516_ApesOfState_Square.jpg"
   },
   {
     "id": "xray-6af286f0980f3337a7b7b0cb",
