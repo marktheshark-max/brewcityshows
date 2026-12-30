@@ -312,6 +312,18 @@
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1798039899858-Z2UOEYON7EV2BCZSXCV8/20270126_MemorySpector_Square.jpg"
   },
   {
+    "id": "xray-6b33d968e748b66f71c65671",
+    "artist": "Roxy Toxin Presents: Sickening: Hyperpop",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-01-29",
+    "time": "8:00 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/01/29/roxytoxinhyperpop",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1798560651167-2FXST4C510WVJ5VXFND6/20270129_RoxyToxinHyperpop_Square.jpg"
+  },
+  {
     "id": "shank-2027-01-29-59",
     "artist": "Hypnotized: The Music of Fleetwood Mac",
     "venue": "Shank Hall",
@@ -394,6 +406,18 @@
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/02/07/siniu",
     "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1794798940935-PZ4WZNNELBSMNWCM5G9O/20270207_Siniu_Square.jpg"
+  },
+  {
+    "id": "xray-6b3457304f483d03c41c557f",
+    "artist": "Dan Krill / Eric Wolf / Moonchild",
+    "venue": "X-Ray Arcade",
+    "neighborhood": "Cudahy",
+    "date": "2027-02-09",
+    "time": "6:00 PM",
+    "age": "All Ages / Check Venue",
+    "price": "See Tickets",
+    "ticketUrl": "https://xrayarcade.com/calendar/2027/02/09/dankrill",
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1798592768278-V6IVYYUDZJQMF0SHHTC9/20270209_DanKrill_Square.jpg"
   },
   {
     "id": "shank-2027-02-11-91",
@@ -589,7 +613,7 @@
   },
   {
     "id": "xray-6ab68eaa6b091d50ff059f66",
-    "artist": "Youth Fountain / Not My Weekend",
+    "artist": "Youth Fountain / Not My Weekend / Bayview Lane / Walk Off",
     "venue": "X-Ray Arcade",
     "neighborhood": "Cudahy",
     "date": "2027-02-27",
@@ -597,7 +621,7 @@
     "age": "All Ages / Check Venue",
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/02/27/youthfountain",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1790709514747-O86XP72M8PMDGQFYBA2Y/20270227_YouthFountain_Square.jpg"
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1798594032411-SC0ZG9P7E2CUWSPY5C6F/20270227_YouthFountain_Square.jpg"
   },
   {
     "id": "xray-6b10874cc6327f5ba0c078a3",
