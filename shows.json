@@ -1,17 +1,5 @@
 [
   {
-    "id": "xray-6b0a2a2658884038fd768b7f",
-    "artist": "New Years Eve 2027 Blacklight Glow Party",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2026/12/31/newyearseve2027",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1795828541325-DGLFP4M0MD4LNPD96CI5/20261231_GothBarge_Square.jpg"
-  },
-  {
     "id": "xray-6b1072dbf53a542cb3100bb6",
     "artist": "SEVERIN NEW YEARS TAKEOVER: Devilfish / Cruel Jaws",
     "venue": "X-Ray Arcade",
