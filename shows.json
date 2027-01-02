@@ -1,17 +1,5 @@
 [
   {
-    "id": "xray-6b1072dbf53a542cb3100bb6",
-    "artist": "SEVERIN NEW YEARS TAKEOVER: Devilfish / Cruel Jaws",
-    "venue": "X-Ray Arcade",
-    "neighborhood": "Cudahy",
-    "date": "2027-01-01",
-    "time": "6:30 PM",
-    "age": "All Ages / Check Venue",
-    "price": "See Tickets",
-    "ticketUrl": "https://xrayarcade.com/calendar/2027/01/01/severintakeovernightone",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796240648850-CSQ76GDMHZD1AVDAV606/20270101_Severin_Square.jpg"
-  },
-  {
     "id": "xray-6b10796abfb99d49ef344a94",
     "artist": "SEVERIN NEW YEARS TAKEOVER: The Crippled Masters / The Dragon Lives Again",
     "venue": "X-Ray Arcade",
@@ -529,7 +517,7 @@
   },
   {
     "id": "xray-6b0ee1cff029ba1f5d944611",
-    "artist": "Hed PE / Primer 55",
+    "artist": "Hed PE / Primer 55 / Union Undead",
     "venue": "X-Ray Arcade",
     "neighborhood": "Cudahy",
     "date": "2027-02-23",
@@ -537,7 +525,7 @@
     "age": "All Ages / Check Venue",
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/02/23/hedpe",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1796138137923-WW4KYVN2NGX4O7288KB5/20270223_HedPE_Square.jpg"
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1798859648765-C6CMP9Y7SN9JOBUS14DS/20270223_HedPE_Square.jpg"
   },
   {
     "id": "xray-6b28bc3aff4fe50a3dcb368c",
@@ -553,7 +541,7 @@
   },
   {
     "id": "xray-6b1c5870d7e8de3afb48dedd",
-    "artist": "Silent Civilian / Heartsick",
+    "artist": "Silent Civilian / Heartsick / Age of the Fallen / Cease to See",
     "venue": "X-Ray Arcade",
     "neighborhood": "Cudahy",
     "date": "2027-02-24",
@@ -561,7 +549,7 @@
     "age": "All Ages / Check Venue",
     "price": "See Tickets",
     "ticketUrl": "https://xrayarcade.com/calendar/2027/02/24/silentcivilian",
-    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1797214845843-33LMKN0CMIYMJT3UY3MR/20270224_SilentCivilian_Square.jpg"
+    "image": "https://images.squarespace-cdn.com/content/v1/5c462fd0c3c16a9eac57b7ca/1798861368649-1WUTFQWV0LU7CCY6S76J/20270224_SilentCivilian_Square.jpg"
   },
   {
     "id": "shank-2027-02-24-123",
